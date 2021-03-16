@@ -1,4 +1,4 @@
-### References
+## References
 
 - [`man zshbuiltins`](https://linux.die.net/man/1/zshbuiltins)
 - [`man zshmisc`](https://linux.die.net/man/1/zshmisc)
