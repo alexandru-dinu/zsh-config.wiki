@@ -5,6 +5,10 @@
 - [`man zshoptions`](https://linux.die.net/man/1/zshoptions)
 - [256 color chart](https://upload.wikimedia.org/wikipedia/commons/1/15/Xterm_256color_chart.svg)
 
+### vi-mode
+- https://gist.github.com/LukeSmithxyz/e62f26e55ea8b0ed41a65912fbebbe52
+- https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/vi-mode
+
 ### async git
 - https://vincent.bernat.ch/en/blog/2019-zsh-async-vcs-info
 - https://github.com/sindresorhus/pure/blob/main/pure.zsh#L258
