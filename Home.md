@@ -14,6 +14,7 @@
 - https://medium.com/@henrebotha/how-to-write-an-asynchronous-zsh-prompt-b53e81720d32
 
 ### `.zshrc` examples
+- https://github.com/vincentbernat/zshrc
 - https://gist.github.com/LukeSmithxyz/e62f26e55ea8b0ed41a65912fbebbe52
 - https://github.com/joshtronic/dotfiles/blob/master/zshrc
 - https://gitlab.com/ronasimi/dotfiles/blob/master/home/.zshrc
