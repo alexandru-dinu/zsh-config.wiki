@@ -13,6 +13,9 @@
 - https://github.com/sindresorhus/pure/blob/main/pure.zsh#L258
 - https://medium.com/@henrebotha/how-to-write-an-asynchronous-zsh-prompt-b53e81720d32
 
+### completions
+- https://github.com/zsh-users/zsh-completions/blob/master/zsh-completions-howto.org
+
 ### `.zshrc` examples
 - https://github.com/vincentbernat/zshrc
 - https://gist.github.com/LukeSmithxyz/e62f26e55ea8b0ed41a65912fbebbe52
