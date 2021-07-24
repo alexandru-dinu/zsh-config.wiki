@@ -6,7 +6,9 @@
 - [256 color chart](https://upload.wikimedia.org/wikipedia/commons/1/15/Xterm_256color_chart.svg)
 
 ### vi-mode
-- ...
+- https://vincent.bernat.ch/en/blog/2019-zsh-async-vcs-info
+- https://github.com/sindresorhus/pure/blob/main/pure.zsh#L258
+- https://medium.com/@henrebotha/how-to-write-an-asynchronous-zsh-prompt-b53e81720d32
 
 ### async git
 - https://github.com/sindresorhus/pure/blob/main/pure.zsh#L258
