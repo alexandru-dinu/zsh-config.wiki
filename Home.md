@@ -6,7 +6,7 @@
 - [256 color chart](https://upload.wikimedia.org/wikipedia/commons/1/15/Xterm_256color_chart.svg)
 
 ### vi-mode
-- https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/vi-mode
+- ...
 
 ### async git
 - https://github.com/sindresorhus/pure/blob/main/pure.zsh#L258
