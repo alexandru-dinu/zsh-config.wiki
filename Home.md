@@ -9,9 +9,7 @@
 - https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/vi-mode
 
 ### async git
-- https://vincent.bernat.ch/en/blog/2019-zsh-async-vcs-info
 - https://github.com/sindresorhus/pure/blob/main/pure.zsh#L258
-- https://medium.com/@henrebotha/how-to-write-an-asynchronous-zsh-prompt-b53e81720d32
 
 ### completions
 - https://github.com/zsh-users/zsh-completions/blob/master/zsh-completions-howto.org
